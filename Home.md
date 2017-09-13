@@ -4,7 +4,7 @@ If you are looking for anything and don't find it, feel free to add a page!
 
 ## Installation
 
-- Shared hosting
+- [[Installation: Shared hosting]]
 - Ubuntu
   - Apache
   - Nginx
