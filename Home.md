@@ -4,11 +4,14 @@ If you are looking for anything and don't find it, feel free to add a page!
 
 ## Installation
 
+### Stage 1: Files & Server
 - [[Installation [1]: Shared hosting]]
-- [[Installation [1]: Dedicated hosting - Ubuntu]]
-  - [[Apache config]]
-  - [[Nginx config]]
+- [[Installation [1]: Ubuntu & Apache]]
+- [[Installation [1]: Ubuntu & Nginx]]
+### Stage 2: Config & Database
 - [[Installation [2]: Configuration]]
+### Stage 3: Initial Setup & Personalisation
+- [[Installation [3]: Personalisation]]
 
 ## How to use
 
