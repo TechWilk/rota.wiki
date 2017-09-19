@@ -4,11 +4,11 @@ If you are looking for anything and don't find it, feel free to add a page!
 
 ## Installation
 
-- [[Installation: Shared hosting]]
-- Ubuntu
-  - Apache
-  - Nginx
-- Site config
+- [[Installation [1]: Shared hosting]]
+- [[Installation [1]: Dedicated hosting - Ubuntu]]
+  - [[Apache config]]
+  - [[Nginx config]]
+- [[Installation [2]: Configuration]]
 
 ## How to use
 
