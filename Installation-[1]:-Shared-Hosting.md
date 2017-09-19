@@ -40,7 +40,7 @@ ln -s rota/public public_html
 
 That should be it! The files for Rota are now installed on the server.
 
-Next up, configuration.
+Next up, [[Installation [2]: Configuration]]
 
 ***
 
@@ -56,4 +56,4 @@ If you can't create symbolic links there are a couple of methods you can use to 
 
 ### Time to configure
 
-You've made it through stage 1. Next up, configuration.
+You've made it through stage 1. Next up, [[Installation [2]: Configuration]].
