@@ -1,15 +1,6 @@
 # Stage 1 (for Shared Hosting)
 
-Rota is designed for most of its files to be stored **outside** of the webroot folder. This is considered best practice and provides a level of security hardening by reducing the attack service of the webapp. The directory structure will probably look something like this:
-
-```
-my_site.com/
-- data/
-- cgi_bin/
-- public_html/
-```
-
-We are going to aim for a structure which looks more like this:
+Rota is designed for most of its files to be stored **outside** of the webroot folder. This is considered best practice and provides a level of security hardening by reducing the attack service of the webapp. The directory structure will probably end up looking something like this:
 
 ```
 my_site.com/
@@ -17,7 +8,10 @@ my_site.com/
 - cgi_bin/
 - public_html/ > rota/public/ (as a symbolic link)
 - rota/
+  - config/
   - public/
+  - src/
+  - templates/
   - etc...
 ```
 
