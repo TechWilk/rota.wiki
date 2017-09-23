@@ -30,6 +30,11 @@ git clone https://github.com/TechWilk/rota.git
 ### Allow access from the internet
 Currently it should be impossible to access any of the rota webpages or files across the internet. We need to link the `public` folder (in the rota folder you've just downloaded) to the webroot of your site. (replacing `public_html` with your webroot folder name)
 
+First up, rename your existing webroot folder (in case you want it back later)
+```
+mv public_html{,.bk}
+```
+Then create the symbolic link
 ```
 ln -s rota/public public_html
 ```
