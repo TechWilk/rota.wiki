@@ -29,3 +29,14 @@ It should end up look something like:
 ```
 0 9 * * * /var/www/rota.example.com/cron/daily.sh https://rota.example.com pz1X51PLyoZw-eCZIKPH8iw_Ufenjn
 ```
+
+> Note: cron jobs use the following syntax - * means every)
+> ```
+> # +---------------- minute (0 - 59)
+> # |  +------------- hour (0 - 23)
+> # |  |  +---------- day of month (1 - 31)
+> # |  |  |  +------- month (1 - 12)
+> # |  |  |  |  +---- day of week (0 - 6) (Sunday=0)
+> # |  |  |  |  |
+>   *  *  *  *  *  command to be executed
+> ```
