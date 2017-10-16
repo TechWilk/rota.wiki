@@ -15,7 +15,7 @@ coming soon...
 
 ## Automated notifications
 
-In order to setup automated notifications, you'll need to run the daily job (`cron/daily.sh`) using [cron](https://linux.die.net/man/1/crontab) (or similar scheduling service).
+In order to use automated notifications, you'll need to run the daily job (`cron/daily.sh`) using [cron](https://linux.die.net/man/1/crontab) (or similar scheduling service).
 You can choose what time the notifications are sent by changing the time the job runs.
 
 To send notification at 9am in the morning, add the following in your crontab file (replacing the underscored_words with your configuration, which will depend on your host).
