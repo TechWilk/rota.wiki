@@ -41,6 +41,12 @@ ln -s rota/public public_html
 
 > NOTE: It is perfectly possible to access Rota as a subdirectory on your site (i.e. mysite.com/rota, rather than rota.mysite.com). In this case, make the symbolic link to the subfolder of your choice, rather than the webroot, and the above command would read `ln -s rota/public public_html/rota`
 
+### Install dependencies
+We rely on some other awesome open source projects to make Rota great. You’ll need to install these using [Composer](https://getcomposer.org/doc/00-intro.md).
+```
+composer install --no-dev --optimize-autoloader
+```
+
 ### Admire you're handiwork!
 
 That should be it! The files for Rota are now installed on the server.
