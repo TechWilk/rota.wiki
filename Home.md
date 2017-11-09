@@ -15,6 +15,7 @@ If you are looking for anything and don't find it, feel free to add a page!
 
 ## How to use
 
+- [[Terminology]]
 - Initial setup
 - Common functions
 
