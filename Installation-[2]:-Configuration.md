@@ -5,13 +5,9 @@ Once you have the files, you need to navigate into the `config/` folder and upda
 Rename all the files to remove 'default' from the filename
 i.e. `database.default.php` becomes `database.php`
 
-## Setup your database
+## Setup your database & Creating first Admin user
 
-coming soon...
-
-## Creating first Admin user
-
-coming soon...
+Navigate to `/install` and follow the on-screen instructions.
 
 ## Automated notifications
 
