@@ -6,8 +6,8 @@ If you are looking for anything and don't find it, feel free to add a page!
 
 ### Stage 1: Files & Server
 - [[Installation [1]: Shared hosting]]
-- [[Installation [1]: Ubuntu & Apache]]
-- [[Installation [1]: Ubuntu \& Nginx]]
+- [[Installation [1]: Ubuntu and Apache]]
+- [[Installation [1]: Ubuntu and Nginx]]
 ### Stage 2: Config & Database
 - [[Installation [2]: Configuration]]
 ### Stage 3: Initial Setup & Personalisation
