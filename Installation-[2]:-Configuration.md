@@ -5,7 +5,22 @@ Once you have the files, you need to navigate into the `config/` folder and upda
 Rename all the files to remove 'default' from the filename
 i.e. `database.default.php` becomes `database.php`
 
-## Setup your database & Creating first Admin user
+## Setup your database
+
+Add the database user's credentials to `database.php` in the `config/` folder you were just in.
+
+To use the automated schema installation in the next step, you need a database user with the following permissions:
+* `CREATE`
+* `INSERT`
+* `UPDATE`
+* `DELETE`
+* `CREATE`
+* `ALTER`
+* `DROP`
+
+If you want to install the database schema yourself (and manage any future migrations manually) then you can omit the `CREATE`, `ALTER` and `DROP` privileges.
+
+## Installing database schema & Creating first Admin user
 
 Navigate to `/install` and follow the on-screen instructions.
 
