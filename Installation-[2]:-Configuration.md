@@ -17,8 +17,9 @@ To use the automated schema installation in the next step, you need a database u
 * `CREATE`
 * `ALTER`
 * `DROP`
+* `REFERENCES`
 
-If you want to install the database schema yourself (and manage any future migrations manually) then you can omit the `CREATE`, `ALTER` and `DROP` privileges.
+If you want to install the database schema yourself (and manage any future migrations manually) then you can omit the `CREATE`, `ALTER`, `DROP` and `REFERENCES` privileges.
 
 ## Installing database schema & Creating first Admin user
 
