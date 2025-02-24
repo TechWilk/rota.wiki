@@ -23,7 +23,9 @@ If you want to install the database schema yourself (and manage any future migra
 
 ## Installing database schema & Creating first Admin user
 
-Navigate to `/install` and follow the on-screen instructions.
+In your web browser, navigate to `/install` and follow the on-screen instructions.
+
+(for example, if you're hosting the rota on the subdomain `rota.example.com`, open your web browser to `https://rota.example.com/install`
 
 ## Automated notifications
 
